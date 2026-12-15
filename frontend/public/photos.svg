@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+ <defs>
+  <filter id="shadow" x="-50%" y="-50%" width="200%" height="220%">
+   <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#39230d" flood-opacity=".15"/>
+  </filter>
+  <linearGradient id="sky" x2="0" y2="1">
+   <stop stop-color="#ffa069"/><stop offset="1" stop-color="#fff1b8"/>
+  </linearGradient>
+  <clipPath id="frame"><rect width="112" height="82" rx="5"/></clipPath>
+  <path id="tree" d="M0 0l-3 12h1l-4 10h2l-4 12H8L4 22h2L2 12h1z"/>
+  <rect id="card" x="-6" y="-6" width="124" height="94" rx="10" fill="white" stroke="#e6dfd9" stroke-width=".8"/>
+ </defs>
+ <g filter="url(#shadow)">
+  <g transform="translate(33 42) rotate(-15 56 41)">
+   <use href="#card"/>
+   <g clip-path="url(#frame)">
+    <rect width="112" height="82" fill="#9bd4ef"/>
+    <path fill="#ecf8ff" d="M-3 38L18 17l15 21 20-15 36 45H0z"/>
+    <path fill="#639ac4" d="M0 37l16-16-4 14 9-4 22 42H0z"/>
+    <path fill="#3a6184" d="M0 48l17 11 16 6 75-30v50H0z"/>
+   </g>
+  </g>
+  <g transform="translate(95 40) rotate(15 56 41)">
+   <use href="#card"/>
+   <g clip-path="url(#frame)">
+    <rect width="112" height="82" fill="#c6e8e5"/>
+    <path fill="#73b5a1" d="M0 70l81-45 16 16 17-12v55H0z"/>
+    <path fill="#327875" d="M0 75l80-12 34-20v42H0z"/>
+    <g fill="#194e50"><use href="#tree" x="103" y="43"/><use href="#tree" x="95" y="51"/></g>
+   </g>
+  </g>
+  <g transform="translate(64 20)">
+   <use href="#card"/>
+   <g clip-path="url(#frame)">
+    <rect width="112" height="82" fill="url(#sky)"/>
+    <circle cx="71" cy="30" r="14" fill="#fff6d6"/>
+    <path fill="#fc9160" d="M0 35l16-8 20 11 8-3 30 12 26-19 15 8v50H0z"/>
+    <path fill="#e56641" d="M0 36l19 6 21 10 24-8 10 2 23-8 16-11v60H0z"/>
+    <path fill="#ac4435" d="M0 37l29 14 18 3 10 7 25-8 30-13v43H0z"/>
+    <path fill="#ffb071" d="M24 58h62L66 68H31z"/>
+    <path fill="#ffda92" d="M55 59h21l-9 2 6 1H52l11-2z"/>
+    <path fill="#533331" d="M0 45l33 16 20 6 29-9 30-11v40H0z"/>
+    <g fill="#262c31">
+     <use href="#tree" x="8" y="32"/><use href="#tree" x="19" y="45"/><use href="#tree" x="29" y="53"/>
+     <use href="#tree" x="108" y="35"/><use href="#tree" x="98" y="43"/><use href="#tree" x="86" y="51"/>
+     <path d="M0 52l37 16 28 6 47-17v27H0z"/>
+    </g>
+    <path stroke="#713f31" fill="none" stroke-linecap="round" d="M27 17q3 0 5 3 2-3 5-3m3-6q2 0 3 2 2-2 4-2"/>
+   </g>
+  </g>
+ </g>
+</svg>

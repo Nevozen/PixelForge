@@ -1,0 +1,16 @@
+*
+!package.json
+!package-lock.json
+!tsconfig.json
+!vite.config.ts
+!nginx.conf
+!index.html
+!src/*.ts
+!src/*.tsx
+!src/*.css
+!public/mark.svg
+!public/photos.svg
+!public/city.jpg
+!public/coast.jpg
+!public/dog.jpg
+!public/lake.jpg
